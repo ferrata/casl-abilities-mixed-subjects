@@ -1,0 +1,15 @@
+{
+  "name": "casl-abilities-mixed-subjects",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@casl/ability": "^6.7.3"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.9",
+    "typescript": "^5.6.3"
+  }
+}
